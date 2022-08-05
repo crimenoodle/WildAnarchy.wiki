@@ -1,0 +1,117 @@
+Here is a reference for all of the commands you can run in-game:
+
+## /admin
+Tells you who the admin of the server is
+
+## /afk
+Marks you as AFK in the player Tab list. If you run it while already afk, it will remove your AFK status.
+
+**Aliases:**
+- /away
+
+## /colors
+Shows you a list of color codes that you can use in chat or in /nicknames
+
+## /discord
+Gives you a link to the official WildAnarchy Discord
+
+## /help
+Lists commands you can use in game
+
+## /ignore
+Allows you to ignore a player in chat.
+
+**Usage**:
+- /ignore <playername> (ignores a player)
+- /ignore list (lists players you have ignored)
+
+## /ignorejoins
+Allows you to ignore join/leave messages for all or individual players.
+
+**Usage:**
+- /ignorejoins (alone, this command will ignore all join and leave messages)
+- /ignorejoins whitelist <playername> (whitelist a player, so that even when you are ignoring joins, you will see their joins)
+
+## /info
+Gives you some basic info about the server
+
+## /joindate
+Returns your join date, or the joindate of a player
+
+**Usage:**
+- /joindate (return your join date)
+- /joindate <playername> (returns the join date of a player)
+
+**Aliases:**
+- /jd
+
+## /kill
+Allows you to easily kill yourself in-game. 
+
+**Aliases:**
+- /suicide
+
+## /list
+Lists the players online.
+
+## /msg
+Allows you to message another player privately.
+
+**Usage:**
+- /msg <playername> <message> (sends a private message to another player)
+
+**Aliases:**
+- /tell
+- /t
+- /whisper
+
+## /playtime
+Tells you your total playtime on the server, or the total playtime of another player.
+
+**Usage:**
+- /playtime (returns your playtime total)
+- /playtime <playername> (returns another player's total playtime)
+
+**Aliases:**
+- /pt
+
+## /reply
+Allows you to privately reply to the last player that sent you a private message.
+
+**Usage:**
+- /reply <message>
+
+**Aliases:**
+- /r
+
+## /rules
+Returns the rules of the server.
+
+## /seed
+Returns the seed of the server.
+
+## /suffix (Donor Only)
+Allows you to set a suffix after your name (sort of like a custom rank name). Supports color codes found in /colors
+
+**Usage:**
+- /suffix help
+- /suffix set <suffix>
+- /suffix clear
+
+## /toggledeathmsg
+Allows you to ignore/unignore death messages from other players.
+
+## /tps
+Allows you to check the TPS (Ticks Per Second) of the server, which should be 20 if there is no lag.
+
+## /unignore
+Allows you to unignore a player you are currently ignoring.
+
+**Usage:**
+- /unignore <playername>
+
+## /vote
+Returns a list of voting sites that you can vote on to support our server!
+
+## /website
+Returns a link to our website
