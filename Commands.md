@@ -75,6 +75,12 @@ Tells you your total playtime on the server, or the total playtime of another pl
 **Aliases:**
 - /pt
 
+## /plugins
+Returns a list of all plugins installed on the server>
+
+**Aliases:**
+- /pl
+
 ## /reply
 Allows you to privately reply to the last player that sent you a private message.
 
