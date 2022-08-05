@@ -1,4 +1,4 @@
-Here is a reference for all of the commands you can run in-game:
+# Here is a reference for all of the commands you can run in-game:
 
 ## /admin
 Tells you who the admin of the server is
