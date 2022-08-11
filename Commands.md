@@ -122,3 +122,15 @@ Returns a list of voting sites that you can vote on to support our server!
 
 ## /website
 Returns a link to our website
+
+## /whois
+Allows you to get the real IGN/playername of a nicknamed player.
+
+**Usage:**
+- /whois <nickname>
+
+**Aliases**:
+- /wi
+- /realname
+- /rn
+- /ign
