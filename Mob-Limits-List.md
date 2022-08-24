@@ -1,5 +1,5 @@
 ### Mob/Entity Type Limits
-Below is a list of the Limits on each individual type of Mob/Entity in the game. This list is subject to change but is up to date as of late May 2021. This is a direct copy/paste from the Farm Limiter config to make this list easier for me to maintain. I have multiple different rules set to control different types of entities, and some mobs share limits and are therefore included together. Here's a description of each of the config keys / values to help you read the config:
+Below is a list of the Limits on each individual type of Mob/Entity in the game. This list is subject to change but is up to date as of late August 2022. This is a direct copy/paste from the Farm Limiter config to make this list easier for me to maintain. I have multiple different rules set to control different types of entities, and some mobs share limits and are therefore included together. Here's a description of each of the config keys / values to help you read the config:
 - entities: the entities that should be included in the check. "all" means all living entities. 
 - exclude: entities that should be excluded from this check; only used with checks that use "all"; all mobs EXCEPT these will be limited this way
 - worlds: the worlds this check should be run in, always "all"
