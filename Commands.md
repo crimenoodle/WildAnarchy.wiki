@@ -20,7 +20,7 @@ Allows you to wear whatever item is in your hand as a hat (not all items work)
 Lists commands you can use in game
 
 ## /ignore
-Allows you to ignore a player in chat. See (/unignore)[https://github.com/crimenoodle/WildAnarchy/wiki/Commands#unignore] to unignore players.
+Allows you to ignore a player in chat. See [/unignore](https://github.com/crimenoodle/WildAnarchy/wiki/Commands#unignore) to unignore players.
 
 **Usage**:
 - /ignore `<playername>` (ignores a player)
