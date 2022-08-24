@@ -3,8 +3,8 @@ Below is a list of the Limits on each individual type of Mob/Entity in the game.
 - entities: the entities that should be included in the check. "all" means all living entities. 
 - exclude: entities that should be excluded from this check; only used with checks that use "all"; all mobs EXCEPT these will be limited this way
 - worlds: the worlds this check should be run in, always "all"
-- distance: This is the **Distance** value described [here](https://github.com/sleepylessons/NetherAnarchy/wiki/How-Mob-Limits-Work#how-the-distance--grouping-system-works).
-- max-amount: This is the **Cap** value described [here](https://github.com/sleepylessons/NetherAnarchy/wiki/How-Mob-Limits-Work#how-the-distance--grouping-system-works).
+- distance: This is the **Distance** value described [here](https://github.com/crimenoodle/WildAnarchy/wiki/How-Mob-Limits-Work#how-the-distance--grouping-system-works).
+- max-amount: This is the **Cap** value described [here](https://github.com/crimenoodle/WildAnarchy/wiki/How-Mob-Limits-Work#how-the-distance--grouping-system-works).
 
 List of mob rules:
 ```
