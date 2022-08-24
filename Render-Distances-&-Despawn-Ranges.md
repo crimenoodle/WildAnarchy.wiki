@@ -42,7 +42,8 @@ despawn-ranges:
         soft: 32
 ```
 
-##Nether Roof View Distance:
+## Nether Roof View Distance:
+
 We dynamically change the view distance on the Nether Roof when you are traveling, to reduce the amount of chunks you generate while doing so. This means you won't be able to see as far while you are moving, but if you stop moving, your view distance is restored to the defaults.
 
 When traveling on the Nether Roof, your view and simulation distances are set to `2`.
