@@ -23,7 +23,7 @@ Lists commands you can use in game
 Allows you to ignore a player in chat.
 
 **Usage**:
-- /ignore <playername> (ignores a player)
+- /ignore `<playername>` (ignores a player)
 - /ignore list (lists players you have ignored)
 
 ## /ignorejoins
@@ -41,7 +41,7 @@ Returns your join date, or the joindate of a player
 
 **Usage:**
 - /joindate (return your join date)
-- /joindate <playername> (returns the join date of a player)
+- /joindate `<playername>` (returns the join date of a player)
 
 **Aliases:**
 - /jd
@@ -59,7 +59,7 @@ Lists the players online.
 Allows you to message another player privately.
 
 **Usage:**
-- /msg <playername> <message> (sends a private message to another player)
+- /msg `<playername>` `<message>` (sends a private message to another player)
 
 **Aliases:**
 - /tell
@@ -71,7 +71,7 @@ Tells you your total playtime on the server, or the total playtime of another pl
 
 **Usage:**
 - /playtime (returns your playtime total)
-- /playtime <playername> (returns another player's total playtime)
+- /playtime `<playername>` (returns another player's total playtime)
 
 **Aliases:**
 - /pt
@@ -86,7 +86,7 @@ Returns a list of all plugins installed on the server>
 Allows you to privately reply to the last player that sent you a private message.
 
 **Usage:**
-- /reply <message>
+- /reply `<message>`
 
 **Aliases:**
 - /r
@@ -102,7 +102,7 @@ Allows you to set a suffix after your name (sort of like a custom rank name). Su
 
 **Usage:**
 - /suffix help
-- /suffix set <suffix>
+- /suffix set `<suffix>`
 - /suffix clear
 
 ## /toggledeathmsg
@@ -121,7 +121,7 @@ Allows you to check the TPS (Ticks Per Second) of the server, which should be 20
 Allows you to unignore a player you are currently ignoring.
 
 **Usage:**
-- /unignore <playername>
+- /unignore `<playername>`
 
 ## /vote
 Returns a list of voting sites that you can vote on to support our server!
@@ -133,7 +133,7 @@ Returns a link to our website
 Allows you to get the real IGN/playername of a nicknamed player.
 
 **Usage:**
-- /whois <nickname>
+- /whois `<nickname>`
 
 **Aliases**:
 - /wi
