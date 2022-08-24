@@ -108,6 +108,12 @@ Allows you to set a suffix after your name (sort of like a custom rank name). Su
 ## /toggledeathmsg
 Allows you to ignore/unignore death messages from other players.
 
+## /togglespeedwarnings
+Allows you to toggle on/off the speed limit warning action text that appears when you break the speed limit
+
+**Aliases:**
+- /tsw
+
 ## /tps
 Allows you to check the TPS (Ticks Per Second) of the server, which should be 20 if there is no lag.
 
