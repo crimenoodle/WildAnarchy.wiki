@@ -16,7 +16,7 @@ With Farm Limiter, mobs are put into "groups" based on their closeness to one an
 
 Distance can be the trickier part to understand, as mobs can be "chained" together into a group by their closeness, so I'll give you an example using Withers to make it a bit easier. Keep in mind that Distance is taken into account in all directions/dimensions, x,y,z. 
 
-Imagine we had a **Distance** value of **10** and a **Cap** value of **2** on Withers (these are not the true Distance or Cap values for Withers on NA, just example values -- the real values for limits can be found [here](https://github.com/sleepylessons/NetherAnarchy/wiki/Mob-Limits-List)). The effect of this would be that only 2 Withers can exist in an area of 10 x 10 blocks, provided they were standing on the same block. But weird stuff starts happening if we start to space them out and try to spawn more of them.
+Imagine we had a **Distance** value of **10** and a **Cap** value of **2** on Withers (these are not the true Distance or Cap values for Withers on NA, just example values -- the real values for limits can be found [here](https://github.com/crimenoodle/WildAnarchy/wiki/Mob-Limits-List)). The effect of this would be that only 2 Withers can exist in an area of 10 x 10 blocks, provided they were standing on the same block. But weird stuff starts happening if we start to space them out and try to spawn more of them.
 
 If I spawn a Wither (Let's call it `Wither A`) at 0,0,0 in the OW, and another Wither (`Wither B`) at 10,0,0, neither will get culled, because they are under the **Cap** of 2
 
