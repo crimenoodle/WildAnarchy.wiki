@@ -8,7 +8,7 @@ On NetherAnarchy, like many other Paper/Pufferfish servers, we have TWO (2) rend
 
 ```
 view-distance: 3
-simulation-distance: 5
+simulation-distance: 6
 ```
 
 ## Despawn Ranges
