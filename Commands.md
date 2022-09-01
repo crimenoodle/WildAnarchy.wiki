@@ -13,6 +13,9 @@ Shows you a list of color codes that you can use in chat or in /nicknames
 ## /discord
 Gives you a link to the official WildAnarchy Discord
 
+## /donate
+Gives you a link to donate to the server
+
 ## /hat (Donor Only)
 Allows you to wear whatever item is in your hand as a hat (not all items work)
 
