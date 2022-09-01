@@ -26,12 +26,12 @@ Allows you to ignore a player in chat. See [/unignore](https://github.com/crimen
 - /ignore `<playername>` (ignores a player)
 - /ignore list (lists players you have ignored)
 
-## /ignorejoins
-Allows you to ignore join/leave messages for all or individual players.
+## /togglejoins
+Allows you to ignore/unignore join/leave messages
 
-**Usage:**
-- /ignorejoins (alone, this command will ignore all join and leave messages)
-- /ignorejoins whitelist <playername> (whitelist a player, so that even when you are ignoring joins, you will see their joins)
+**Aliases:**
+- /togglejoinmsg
+- /tj
 
 ## /info
 Gives you some basic info about the server
@@ -105,8 +105,12 @@ Allows you to set a suffix after your name (sort of like a custom rank name). Su
 - /suffix set `<suffix>`
 - /suffix clear
 
-## /toggledeathmsg
-Allows you to ignore/unignore death messages from other players.
+## /toggledeaths
+Allows you to ignore/unignore death messages
+
+**Aliases:**
+- /toggledeathmsg
+- /td
 
 ## /togglespeedwarnings
 Allows you to toggle on/off the speed limit warning action text that appears when you break the speed limit
