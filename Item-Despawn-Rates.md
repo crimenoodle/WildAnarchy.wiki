@@ -4,7 +4,7 @@ However, more important items such as armor or shulkers will despawn at the vani
 
 Finally, some very unimportant (or high-drop prone items, such as carpets from carpet dupers or dirt/cobblestone) have extremely low despawn times, as they are much more likely to be dropped in high quantities and are not hard to replace if despawned.
 
-Despawn Rates per Item Type:
+Despawn Rates per Item Type
 ---
 Below is the time in ticks each of these item types will take to despawn. Anything not on this list despawns in 3000 ticks.
 
