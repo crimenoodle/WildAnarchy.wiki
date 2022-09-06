@@ -2,7 +2,7 @@ On NetherAnarchy, like many other Paper/Pufferfish servers, we have TWO (2) rend
 
 `view-distance` controls how many chunks around you will TICK; this means mobs and other entities within this distance will tick/perform actions/are available for interaction.
 
-`simulation-distance` controls how many chunks around you that you can SEE; If `no-tick-view-distance` is set to 4, but `view-distance` is set to 3, then you can SEE 4 chunks around you, but only 3 of them are TICKING.
+`simulation-distance` controls how many chunks around you that you can SEE; If `simulation-distance` is set to 4, but `view-distance` is set to 3, then you can SEE 4 chunks around you, but only 3 of them are TICKING.
 
 ## View Distances
 
