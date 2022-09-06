@@ -1,4 +1,4 @@
-On NetherAnarchy, like many other Paper/Pufferfish servers, we have TWO (2) render distances. There is a `view-distance` and a `no-tick-view-distance`. Below is a description of both.
+On NetherAnarchy, like many other Paper/Pufferfish servers, we have TWO (2) render distances. There is a `view-distance` and a `simulation-distance`. Below is a description of both.
 
 `view-distance` controls how many chunks around you will TICK; this means mobs and other entities within this distance will tick/perform actions/are available for interaction.
 
