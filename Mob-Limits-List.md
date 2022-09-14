@@ -32,7 +32,7 @@ List of mob rules:
   worlds: all
   distance: 32
   max-amount: 12
-- entities: minecart, minecart chest, minecart command, minecart furnace, minecart mob spawner, minecart tnt, minecart hopper
+- entities: minecart, minecart chest, minecart command, minecart furnace, minecart mob spawner, minecart tnt, minecart hopper, ender crystal
   worlds: all
   distance: 1
   max-amount: 16
