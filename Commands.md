@@ -86,7 +86,7 @@ Returns a list of all plugins installed on the server>
 - /pl
 
 ## /profile
-Returns a link to your player profile on [wildanarchy.org](https://wildanarchy.org/), or the profile of a player of your choice.
+Returns a link to your player profile on [wildanarchy.org](https://wildanarchy.org/), or the profile of a player of your choice. Note that it doesn't check if the player you are searching for actually exists, so if you type a name incorrectly it will just bring you to the profile search (not case-sensitive)
 
 **Usage:**
 - /profile
