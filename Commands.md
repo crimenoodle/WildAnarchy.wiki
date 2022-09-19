@@ -85,6 +85,16 @@ Returns a list of all plugins installed on the server>
 **Aliases:**
 - /pl
 
+## /profile
+Returns a link to your player profile on [wildanarchy.org](https://wildanarchy.org/), or the profile of a player of your choice.
+
+**Usage:**
+- /profile
+- /profile `<playername>`
+
+**Aliases:**
+- /pr
+
 ## /reply
 Allows you to privately reply to the last player that sent you a private message.
 
