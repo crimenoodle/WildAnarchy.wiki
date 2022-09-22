@@ -5,7 +5,7 @@ Below is a list of the Limits on each individual type of Mob/Entity in the game.
 - worlds: the worlds this check should be run in, always "all"
 - distance: This is the **Distance** value described [here](https://github.com/crimenoodle/WildAnarchy/wiki/How-Mob-Limits-Work#how-the-distance--grouping-system-works).
 - max-amount: This is the **Cap** value described [here](https://github.com/crimenoodle/WildAnarchy/wiki/How-Mob-Limits-Work#how-the-distance--grouping-system-works).
-- soft-max-amount: This is a custom setting we've added to the plugin. It is always greater than the `max-amount`. If mobs are over the `soft-max-amount` limit, their AI will be temporarily removed until they are under this limit again. You can also right-click the mob to restore its AI temporarily, although if it remains over limit then it will have its AI removed again. This gives u a chance to move mobs before they are despawned.
+- soft-max-amount: This is a custom setting we've added to the plugin. It is always less than the `max-amount`. If mobs are over the `soft-max-amount` limit, their AI will be temporarily removed until they are under this limit again. You can also right-click the mob to restore its AI temporarily, although if it remains over limit then it will have its AI removed again. This gives u a chance to move mobs before they are despawned.
 
 List of mob rules:
 ```
