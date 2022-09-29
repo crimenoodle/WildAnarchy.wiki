@@ -1,16 +1,24 @@
 We have multiple Speed Limits implemented to allow players to go faster/slower depending on where they are and what they are doing.
 
 ## Speed Limits List
-There are limits for ground on foot, gliding with elytra, vehicles such as horses or boats, when riptiding, and finally a special limit for the Nether Roof. The limits are in BPS (blocks per second)
+There are limits for ground on foot, gliding with elytra, different types of vehicles such as horses and donkeys, specific speed limits for different kinds of boats, when riptiding, and finally a special limit for the Nether Roof. The limits are in BPS (blocks per second)
 ```
-# Max Speed on Ground & Foot / Not Gliding with Elytra
-max-speed-ground: 16
-# Max Speed When Flying (you must be Gliding with Elytra)
-max-speed-flying: 45
-# Max Vehicle Speed
-max-speed-vehicle: 24
-# Max Speed When Riptiding (trident)
-max-speed-riptide: 40
-# Max Speed on Nether Roof (does not matter if you are riding entity, gliding with elytra, or on foot; will always be this limit)
-max-speed-nether-roof: 16
+gliding: 45
+riptiding: 40
+walking: 12
+nether-roof: 12
+vehicles:
+  donkey: 16 # true max speed 14.5 bps
+  horse: 16 # true max speed 14.5 bps
+  llama: 16 # true max speed 14.5 bps
+  minecart: 16 # true max speed 8-11.3 bps
+  mule: 16 # true max speed 14.5 bps
+  pig: 8 # true max speed 5.2 bps
+  skeleton_horse: 12 # true max speed 2.9 bps
+  strider: 8 # true max speed 4.14 bps
+  boats:
+    water: 10 # true max speed 8 bps
+    land: 10 # true max speed 3 bps due to friction, 8bps when falling in air
+    ice: 40 # true max speed 40 bps
+    blue-ice: 75 # true max speed 72.125 bps
 ```
