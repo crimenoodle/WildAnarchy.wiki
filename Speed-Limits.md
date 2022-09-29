@@ -1,8 +1,8 @@
 We have multiple Speed Limits implemented to allow players to go faster/slower depending on where they are and what they are doing.
 
 ## Speed Limits List
-There are limits for ground on foot, gliding with elytra, different types of vehicles such as horses and donkeys, specific speed limits for different kinds of boats, when riptiding, and finally a special limit for the Nether Roof. The limits are in BPS (blocks per second)
-```
+There are limits for ground on foot, gliding with elytra, different types of vehicles such as horses and donkeys, specific speed limits for different kinds of boats, when riptiding, and finally a special limit for the Nether Roof. The limits are in BPS (blocks per second). The comments (Text with `#` in front of it) indicate what the "true" vanilla top speed would be.
+```yml
 gliding: 45
 riptiding: 40
 walking: 12
